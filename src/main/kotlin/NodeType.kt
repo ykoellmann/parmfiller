@@ -1,0 +1,1 @@
+﻿enum class NodeType { SqlText, ParmBuilder, Unknown }
