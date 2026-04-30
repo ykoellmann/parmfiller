@@ -1,6 +1,6 @@
 # parmfiller
 
-JetBrains Rider plugin · v2.0.0
+JetBrains Rider plugin · v2.0.1
 
 Fills parameterized SQL statements with values from the Rider debugger — one click, ready to paste.
 
